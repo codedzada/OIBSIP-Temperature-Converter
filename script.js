@@ -25,15 +25,15 @@ form.addEventListener('submit', (e) => {
     const unit = unitSelect.value;
 
     if (unit === 'celsius' && value < -273.15) {
-        showError("Temperature cannot be below absolute zero<br>(-273.15 °C).");
+        showError("Temperature cannot be below <br> absolute zero(-273.15 °C).");
         return;
     }
     if (unit === 'fahrenheit' && value < -459.67) {
-        showError("Temperature cannot be below absolute zero<br>(-459.67 °F).");
+        showError("Temperature cannot be below <br> absolute zero(-459.67 °F).");
         return;
     }
     if (unit === 'kelvin' && value < 0) {
-        showError("Temperature cannot be below absolute zero<br>(0 K).");
+        showError("Temperature cannot be below <br> absolute zero(0 K).");
         return;
     }
 
